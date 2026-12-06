@@ -5,6 +5,9 @@ A Salesforce-based loan management application designed to manage the complete l
 # Documentation
 [Uploading fineserve-360 by kuchi suneetha.docx…]()
 
+# Demo video Link
+https://drive.google.com/file/d/1Y6UndGNxiQPPTATxgoYl2m96D1HC64-n/view
+
 
 ## Project Overview
 
